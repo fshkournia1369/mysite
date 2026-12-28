@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="a.css">
+        <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Font -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap">
+
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+
+            <img class="main-logo"  src="pic/logo-text.png"  alt="سازمان سنجش">
+
+            <div class="header-left">
+
+                <div class="icon">
+                    <i class="fa-solid fa-rss"></i>
+                    <i class="fa-solid fa-house"></i>
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <i class="fa-solid fa-share-nodes"></i>
+                    <i class="fa-solid fa-globe"></i>
+
+                    <button class="search" aria-label="جستجو">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </div>
+
+                <img class="second-logo"  src="pic/logo-alt1403.png" alt="نشان سازمان">
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Navbar -->
+     <nav class="navbar">
+        <div class="container">
+            <ul class="menu">
+                <li><a href="#">صفحه اصلی</a></li>
+                <li><a href="#">معرفی سازمان
+                     <i class="fa-solid fa-chevron-down"></i></a>
+                     <ul class="dropdown">
+                        <li><a href="#">معرفی سازمان</a></li>
+                        <li><a href="#">اهداف و وظایف</a></li>
+                        <li><a href="#">مدیران سازمان</a></li>
+                        <li><a href="#">ساختار سازمانی</a></li>
+                     </ul>
+                </li>
+
+                 <li><a href="#">اخبار</a></li>
+
+                <li><a href="#"> آزمون‌ها
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+
+                    <ul class="dropdown">
+                        <li><a href="#">آزمون سراسری</a></li>
+                        <li><a href="#">کارشناسی ارشد</a></li>
+                        <li><a href="#">دکتری تخصصی</a></li>
+                        <li><a href="#">آزمون استخدامی</a></li>
+                    </ul>
+                </li>
+
+                <li> <a href="#">میز خدمت</a> </li>
+
+                <li> <a href="#">ارتباط با ما</a> </li>
+
+            </ul>
+
+        </div>
+     </nav>
+     <main>
+        <!-- New Slider -->
+         <section class="hero container">
+
+        <div class="slider">
+
+    <!-- Slide 1 -->
+    <div class="slide-content active">
+        <img src="pic/slide1.jpg" alt="خبر اول">
+
+        <div class="slide-text">
+            <h3>اعلام نتایج نهایی پذیرفته‌شدگان آزمون‌های سراسری و دانشجو معلم</h3>
+        </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide-content">
+        <img src="pic/slide2.jpg" alt="خبر دوم">
+
+        <div class="slide-text">
+            <h3>اطلاعیه ثبت‌نام آزمون سراسری</h3>
+        </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide-content">
+        <img src="pic/slide3.jpg" alt="خبر سوم">
+
+        <div class="slide-text">
+            <h3>اعلام نتایج آزمون کارشناسی ارشد</h3>
+        </div>
+    </div>
+
+    <!-- Slide 4 -->
+    <div class="slide-content">
+        <img src="pic/slide4.jpg" alt="خبر چهارم">
+
+        <div class="slide-text">
+            <h3>اطلاعیه آزمون دکتری تخصصی</h3>
+        </div>
+    </div>
+
+    <!-- Slide 5 -->
+    <div class="slide-content">
+        <img src="pic/slide5.jpg" alt="خبر پنجم">
+
+        <div class="slide-text">
+            <h3>زمان برگزاری آزمون‌های استخدامی</h3>
+        </div>
+    </div>
+
+    <!-- Slide 6 -->
+    <div class="slide-content">
+        <img src="pic/slide6.jpg" alt="خبر ششم">
+
+        <div class="slide-text">
+            <h3>آخرین اخبار سازمان سنجش آموزش کشور</h3>
+        </div>
+    </div>
+
+    <!-- Slider Controls -->
+    <div class="slider-controls">
+
+        <div class="slider-dots">
+            <span class="active"></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <button id="prev">
+            <i class="fa-solid fa-angle-left"></i>
+        </button>
+
+        <button id="pause">
+            <i class="fa-solid fa-pause"></i>
+        </button>
+
+        <button id="next">
+            <i class="fa-solid fa-angle-right"></i>
+        </button>
+
+    </div>
+
+</div>
+            <!-- Side News -->
+            <aside class="side-news">
+
+                <article class="news-item">
+                    <img src="pic/news1.jpg" alt="اطلاعیه">
+                    <a href="#">
+                        اطلاعیه ثبت‌نام آزمون سراسری
+                    </a>
+                </article>
+
+                <article class="news-item">
+                    <img src="pic/news2.jpg" alt="اطلاعیه">
+                    <a href="#">
+                        اعلام زمان برگزاری آزمون کارشناسی ارشد
+                    </a>
+                </article>
+
+                <article class="news-item">
+                    <img src="pic/news3.jpg" alt="اطلاعیه">
+                    <a href="#">
+                        اطلاعیه آزمون دکتری تخصصی
+                    </a>
+                </article>
+
+                <a class="more-news" href="#">
+                    اخبار بیشتر
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+
+            </aside>
+
+        </section>
+
+        <!-- Exam Categories -->
+        <section class="categories">
+
+            <div class="container exam-grid">
+
+                <a href="#">سراسری</a>
+                <a href="#">کارشناسی ارشد</a>
+                <a href="#">کاردانی به کارشناسی</a>
+                <a href="#">کاردانی فنی حرفه‌ای</a>
+
+                <a href="#">جامع علمی کاربردی</a>
+                <a href="#">دکتری تخصصی (Ph.D)</a>
+                <a href="#">پیام نور</a>
+                <a href="#">آزمون‌های بین‌الملل</a>
+
+                <a href="#">استعدادهای درخشان</a>
+                <a href="#">TOLIMO</a>
+                <a href="#">سایر آزمون‌های استخدامی</a>
+                <a href="#">استخدامی متمرکز دستگاه اجرایی</a>
+
+                <a href="#">پذیرش دانشجو معلم</a>
+                <a href="#">سمپاد و نمونه دولتی</a>
+
+            </div>
+        </section>
+
+<!-- Information Section -->
+<section class="information">
+    <div class="container info-grid">
+
+        <!-- Notices -->
+        <div class="info-box">
+            <h3 class="info-title">اطلاعیه</h3>
+
+            <ul class="notice-list">
+                <li>
+                    <a href="#">اطلاعیه ثبت‌نام آزمون سراسری</a>
+                </li>
+                <li>
+                    <a href="#">زمان برگزاری آزمون کارشناسی ارشد</a>
+                </li>
+                <li>
+                    <a href="#">اعلام نتایج آزمون دکتری تخصصی</a>
+                </li>
+                <li>
+                    <a href="#">اطلاعیه آزمون‌های استخدامی</a>
+                </li>
+                <li>
+                    <a href="#">نظرسنجی از داوطلبان آزمون‌ها</a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Multimedia -->
+        <div class="info-box">
+            <h3 class="info-title">چند رسانه‌ای</h3>
+
+            <a href="#" class="media-box">
+                <img src="pic/media.jpg" alt="چند رسانه‌ای">
+                <i class="fa-regular fa-circle-play"></i>
+            </a>
+
+            <p class="media-text">
+                موشن گرافیک سامانه انتخاب رشته مجازی
+            </p>
+        </div>
+
+        <!-- Support -->
+        <div class="info-box">
+            <h3 class="info-title">
+                پاسخگویی و ارتباط با سازمان
+            </h3>
+
+            <a href="#">
+                <img src="pic/support.jpg"
+                     alt="سامانه پاسخگویی">
+            </a>
+        </div>
+
+    </div>
+</section>
+<!-- Quick Links -->
+<section class="quick-links">
+    <div class="container quick-list">
+
+        <a href="#" class="quick-item">
+            <img src="pic/quick1.png" alt="">
+            <div>
+                <h4>سامانه طراحان سوال</h4>
+                <p>سامانه طراحان سوال سازمان</p>
+            </div>
+        </a>
+
+        <a href="#" class="quick-item">
+            <img src="pic/quick2.png" alt="">
+            <div>
+                <h4>دریافت گزارشات مردمی</h4>
+                <p>گزارشات مردمی آزمون‌ها</p>
+            </div>
+        </a>
+
+        <a href="#" class="quick-item">
+            <img src="pic/quick3.png" alt="">
+            <div>
+                <h4>نظرسنجی</h4>
+                <p>میزان رضایت از خدمات</p>
+            </div>
+        </a>
+
+        <a href="#" class="quick-item">
+            <img src="pic/quick4.png" alt="">
+            <div>
+                <h4>مرکز المپیاد علمی</h4>
+                <p>المپیاد علمی دانشجویی</p>
+            </div>
+        </a>
+
+        <a href="#" class="quick-item">
+            <img src="pic/quick5.png" alt="">
+            <div>
+                <h4>مرکز پژوهش و فناوری</h4>
+                <p>مرکز مطالعات</p>
+            </div>
+        </a>
+
+    </div>
+</section>
+<!-- Related Links -->
+<section class="related-links">
+    <div class="container related-list">
+
+        <a href="#">
+            <img src="pic/site1.png" alt="">
+            <span>پایگاه اطلاع‌رسانی</span>
+        </a>
+
+        <a href="#">
+            <img src="pic/site2.png" alt="">
+            <span>ریاست جمهوری</span>
+        </a>
+
+        <a href="#">
+            <img src="pic/site3.png" alt="">
+            <span>پایگاه اطلاع‌رسانی دولت</span>
+        </a>
+
+        <a href="#">
+            <img src="pic/site4.png" alt="">
+            <span>وزارت علوم</span>
+        </a>
+
+        <a href="#">
+            <img src="pic/site5.png" alt="">
+            <span>وزارت بهداشت</span>
+        </a>
+
+        <a href="#">
+            <img src="pic/site6.png" alt="">
+            <span>وزارت آموزش و پرورش</span>
+        </a>
+
+    </div>
+</section>
+
+     </main>
+
+     <!-- Footer -->
+<footer class="footer">
+
+    <div class="container footer-top">
+
+        <p>کلیه حقوق این سایت محفوظ است.</p>
+
+        <div class="social-icons">
+            <a href="#" aria-label="تلگرام">
+                <i class="fa-brands fa-telegram"></i>
+            </a>
+
+            <a href="#" aria-label="اینستاگرام">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="#" aria-label="توییتر">
+                <i class="fa-brands fa-twitter"></i>
+            </a>
+
+            <a href="#" aria-label="ایمیل">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+        </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+
+        <div class="footer-info">
+            <p>آخرین بروزرسانی سایت</p>
+            <p>آمار بازدید سایت</p>
+            <p>مرورگر شما</p>
+        </div>
+
+        <div class="footer-logo">
+            <img src="pic/footer-logo.png" alt="لوگو">
+            <img src="pic/namad.png" alt="نماد">
+        </div>
+
+        <div class="footer-contact">
+            <h3>تماس با ما</h3>
+            <p>آدرس دفتر مرکزی</p>
+            <p>تلفن تماس</p>
+            <p>پست الکترونیکی</p>
+        </div>
+
+    </div>
+
+</footer>
+</body>
+</html>
